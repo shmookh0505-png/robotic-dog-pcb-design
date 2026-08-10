@@ -30,7 +30,7 @@ The final board was designed as a Double-Layer PCB, with the components and conn
 
 ## Preview
 
-![PCB Schematic](images/pcb-schematic.png)
+pcb-schematic.png.jpg
 
 ## Design Tool
 
