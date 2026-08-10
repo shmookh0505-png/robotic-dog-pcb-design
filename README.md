@@ -28,10 +28,6 @@ To solve this issue, the original component was replaced with an MT3608 4-Pin co
 
 The final board was designed as a Double-Layer PCB, with the components and connections arranged to support the robotic dog's power system, controller, servo motors, and sensors.
 
-## Preview
-
-pcb-schematic.png.jpg
-
 ## Design Tool
 
 EasyEDA
